@@ -33,7 +33,13 @@ npm run agent:dry
 
 Set in Cursor Cloud Agents → Secrets (not committed):
 
-- `VITE_WALLETCONNECT_PROJECT_ID` — WalletConnect Cloud project ID for mobile MetaMask
+- `VITE_WALLETCONNECT_PROJECT_ID` — WalletConnect Cloud project ID for mobile MetaMask (required for deploy)
+
+Optional for the server-side agent (`agent/.env`, not Cursor Secrets):
+
+- `ETH_NODE_URL` — Ethereum RPC endpoint
+- `PUBLIC_ADDRESS` — wallet that owns the DSA
+- `PRIVATE_KEY` — for autonomous spell casting (omit for scan-only)
 
 ### PR checklist
 

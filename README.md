@@ -35,7 +35,7 @@ See [agent/README.md](agent/README.md) for full configuration.
 
 ### Phone app (GitHub Pages)
 
-**https://disseveru.github.io/dsa-sdk-cursor/** — see [START_HERE.md](START_HERE.md).
+**https://disseveru.github.io/Dsa/** — see [START_HERE.md](START_HERE.md).
 
 Build and deploy run in **Cursor Cloud Agents** (not GitHub Actions):
 

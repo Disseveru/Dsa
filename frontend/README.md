@@ -12,7 +12,7 @@ Read **[START_HERE.md](../START_HERE.md)** in the repo root — step-by-step gui
 
 Once deployed to GitHub Pages:
 
-**https://disseveru.github.io/dsa-sdk-cursor/**
+**https://disseveru.github.io/Dsa/**
 
 ## What it does on your phone
 

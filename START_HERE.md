@@ -9,7 +9,7 @@ This guide is for you if you only have a phone (like a Moto G) and do not want t
 3. **A little ETH** in MetaMask — for small transaction fees (not the full trade amount)
 4. **The app link** — open this in Chrome on your phone:
 
-   **https://disseveru.github.io/dsa-sdk-cursor/**
+   **https://disseveru.github.io/Dsa/**
 
 ## Step-by-step (about 5 minutes)
 

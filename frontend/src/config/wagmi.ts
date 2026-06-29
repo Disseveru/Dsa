@@ -20,7 +20,7 @@ export const config = createConfig({
       metadata: {
         name: 'DeFi Auto-Earn',
         description: 'Earn from arbitrage and liquidations — no coding needed',
-        url: typeof window !== 'undefined' ? window.location.origin : 'https://disseveru.github.io/dsa-sdk-cursor',
+        url: typeof window !== 'undefined' ? window.location.origin : 'https://disseveru.github.io/Dsa',
         icons: ['https://avatars.githubusercontent.com/u/1'],
       },
     }),

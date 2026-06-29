@@ -41,4 +41,4 @@ git -c user.name="Cursor Agent" -c user.email="agent@cursor.com" commit --no-ver
 git push -f origin HEAD:gh-pages
 popd >/dev/null
 
-echo "==> Live at https://disseveru.github.io/dsa-sdk-cursor/"
+echo "==> Live at https://disseveru.github.io/Dsa/"
